@@ -14,7 +14,7 @@
          Simple HTML elements (text formatting, paragraphs, and lists) can be added inside of <![CDATA[ ]]> tag.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-description -->
     <description><![CDATA[
-    iTrace support for the JetBrains family of Plugins
+    Pair programming (P2) iTrace support for the JetBrains family of Plugins
   ]]></description>
 
     <!-- Product and plugin compatibility requirements.
@@ -28,9 +28,9 @@
     </extensions>
     <actions>
 
-        <action id="ConnectToCore" class="ConnectToCoreAction" text="Connect to iTrace-Core"
+        <action id="ConnectToCoreP2" class="ConnectToCoreActionP2" text="Connect to iTrace-Core (P2)"
                 description="Connect the iTrace-JetBrains plugin to iTrace-Core">
-            <add-to-group group-id="ToolsMenu" anchor="first"/>
+            <add-to-group group-id="RunMenu" anchor="first"/>
         </action>
     </actions>
 </idea-plugin>

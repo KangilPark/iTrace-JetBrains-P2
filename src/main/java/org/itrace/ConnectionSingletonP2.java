@@ -3,12 +3,8 @@ package org.itrace;
 import java.awt.*;
 import java.io.*;
 import java.net.Socket;
-import java.util.Locale;
 import java.util.concurrent.atomic.AtomicReference;
 
-import com.intellij.notification.NotificationType;
-import com.intellij.notification.Notification;
-import com.intellij.notification.Notifications;
 import com.intellij.openapi.application.ApplicationInfo;
 import com.intellij.openapi.application.ApplicationManager;
 import com.intellij.openapi.editor.Document;
@@ -23,21 +19,21 @@ import org.jetbrains.annotations.Nullable;
 
 
 
-public class ConnectionSingleton {
-    private static ConnectionSingleton instance;
+public class ConnectionSingletonP2 {
+    private static ConnectionSingletonP2 instance;
     private Socket socket;
     private BufferedReader in;
     private BufferedWriter xmlFile;
 
     private final String hostName = "127.0.0.1";
-    private final int port = 8008;
+    private final int port = 8009;
 
-    public static ConnectionSingleton getInstance() {
-        if(instance == null) { instance = new ConnectionSingleton(); }
+    public static ConnectionSingletonP2 getInstance() {
+        if(instance == null) { instance = new ConnectionSingletonP2(); }
         return instance;
     }
 
-    private ConnectionSingleton() { }
+    private ConnectionSingletonP2() { }
 
     public void ProcessCoreData(@Nullable Project project, @NotNull ProgressIndicator indicator) {
         try {
@@ -45,7 +41,7 @@ public class ConnectionSingleton {
             in = new BufferedReader(new InputStreamReader(socket.getInputStream()));
         }
         catch (IOException e) {
-            System.err.println("Connection Error - iTrace-Core might not be running");
+            System.err.println("Connection Error - iTrace-Core (P2) might not be running");
             throw new RuntimeException(e);
         }
 

@@ -1,10 +1,10 @@
 import com.intellij.openapi.actionSystem.AnAction;
 import com.intellij.openapi.actionSystem.AnActionEvent;
 import com.intellij.openapi.ui.Messages;
-import org.itrace.ConnectionTask;
+import org.itrace.ConnectionTaskP2;
 
 
-public class ConnectToCoreAction extends AnAction {
+public class ConnectToCoreActionP2 extends AnAction {
 
     @Override
     public void actionPerformed(AnActionEvent e) {
@@ -13,7 +13,7 @@ public class ConnectToCoreAction extends AnAction {
             Messages.showErrorDialog("No project is open. Please open a project first.", "Error");
             return;
         }
-        new ConnectionTask(e.getProject()).queue();
+        new ConnectionTaskP2(e.getProject()).queue();
 
 
     }
