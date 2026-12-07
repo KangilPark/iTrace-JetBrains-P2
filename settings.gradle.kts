@@ -5,4 +5,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = "iTrace-JetBrains"
+rootProject.name = "iTrace-JetBrains-P2"

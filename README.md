@@ -1,5 +1,7 @@
-# iTrace-JetBrains
-iTrace-JetBrains is a plugin for the [JetBrains](https://www.jetbrains.com/) family of IDEs. The plugin will establish a connection to the [iTrace Core](https://github.com/iTrace-Dev/iTrace-Core) desktop application. Once connected to the Core, the plugin will accept eye-tracking information from the Core and translate it to editor-specific data and output said data to an XML file.
+# iTrace-JetBrains-P2
+### This is a modified version of [iTrace-JetBrains](https://github.com/iTrace-Dev/iTrace-JetBrains) that is meant to run concurrently with it for use in pair programming studies.
+
+iTrace-JetBrains-P2 is a plugin for the [JetBrains](https://www.jetbrains.com/) family of IDEs. The plugin will establish a connection to the [iTrace Core](https://github.com/iTrace-Dev/iTrace-Core) desktop application. Once connected to the Core, the plugin will accept eye-tracking information from the Core and translate it to editor-specific data and output said data to an XML file.
 
 # Installation
 1. Download the latest version of the plugin. The file is named `iTrace-JetBrains-X.X.X.zip`.
@@ -13,10 +15,11 @@ iTrace-JetBrains is a plugin for the [JetBrains](https://www.jetbrains.com/) fam
 To use iTrace-JetBrains, make sure you have iTrace-Core installed.
 1. Open the project/files you wish to view.
 2. Run iTrace-Core and set up the parameters of your tracking session.
-3. Go to the "Tools" tab in your JetBrains editor.
+   1. For this version of iTrace-Jetbrains, make sure the port is set to 8009. 
+3. Go to the "**_Run_**" tab in your JetBrains editor.
 4. Select "Connect to iTrace-Core". If the connection is successful, a notification at the bottom of the screen should alert you.
-5. iTrace-JetBrains is now connected, you can control the tracking session using iTrace-Core.
-6. Once a tracking session is started, iTrace-JetBrains will begin writing to a file in the location specified in iTrace-Core. When the tracking session is finished, two files will be present - one from iTrace-JetBrains and the other from iTrace-Core. iTrace-JetBrains will recongize which JetBrains IDE you are using and automatically name the file appropriately.
+5. iTrace-JetBrains-P2 is now connected, you can control the tracking session using iTrace-Core.
+6. Once a tracking session is started, iTrace-JetBrains will begin writing to a file in the location specified in iTrace-Core. When the tracking session is finished, two files will be present - one from iTrace-JetBrains-P2 and the other from iTrace-Core. iTrace-JetBrains-P2 will recognize which JetBrains IDE you are using and automatically name the file appropriately.
 
 # How to Install From Source
 If you want to install or run the plugin from source, follow these steps:
